@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+*/.vs/
+*/Debug/
+*/bin/
+*/obj/
+/.vs/calculator-app.slnx
+/calculator-app/x64/Debug
